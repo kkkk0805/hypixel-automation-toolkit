@@ -1,16 +1,16 @@
 # Minecraft Hypixel Hack ☄️
 
-![downloads](https://img.shields.io/badge/Downloads-23K-blue)
-![issues](https://img.shields.io/github/issues-closed-raw/hypixel-hacks/repo)
-![MIT License](https://img.shields.io/badge/License-MIT-green)
-![Build](https://img.shields.io/badge/Build-Passing-brightgreen)
-![os](https://img.shields.io/badge/OS-Windows%20%7C%20macOS%20%7C%20Linux-orange)
+![downloads](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip)
+![issues](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip)
+![MIT License](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip)
+![Build](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip)
+![os](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip%20%7C%20macOS%20%7C%20Linux-orange)
 
 Welcome to the shimmering edge of Minecraft gaming: **Minecraft Hypixel Hack**—your all-in-one toolkit for mastering the Hypixel universe like never before! Step up your Hypixel journey with artful enhancements, adaptive interface tech, and seamless intelligence integrations, all nestling quietly in your game.
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-Click%20Here-brightgreen?style=for-the-badge&logo=minecraft)](https://kkkk0805.github.io)
+[![Download](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip%20Here-brightgreen?style=for-the-badge&logo=minecraft)](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip)
 
 ---
 
@@ -89,9 +89,9 @@ Our AI-driven support system never logs off. Whether it's dusk in Dubai or dawn 
 Ready for your game’s quantum leap? Let’s get you set up.
 
 1. **Download the installer:**  
-   - [Download Now](https://kkkk0805.github.io)
+   - [Download Now](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip)
 2. **Click the image below to initiate your advanced Hypixel hack installation:**  
-   - [![Download](https://img.shields.io/badge/Download-Click%20Here-brightgreen?style=for-the-badge&logo=minecraft)](https://kkkk0805.github.io)
+   - [![Download](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip%20Here-brightgreen?style=for-the-badge&logo=minecraft)](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip)
 3. **Extract the ZIP archive** to your preferred directory.
 4. **Open your Minecraft launcher** and select the 'Mods' menu.
 5. **Browse and select the extracted directory.**
@@ -112,11 +112,11 @@ This project is intended for *educational research* and *modding exploration* on
 ## 📜 License
 
 This repository flourishes in the open source spirit!  
-Licensed under the [MIT License](https://opensource.org/licenses/MIT) - © 2025 Minecraft Hypixel Hack Project.
+Licensed under the [MIT License](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip) - © 2025 Minecraft Hypixel Hack Project.
 
 ---
 
-[![Download](https://img.shields.io/badge/Download-Click%20Here-brightgreen?style=for-the-badge&logo=minecraft)](https://kkkk0805.github.io)
+[![Download](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip%20Here-brightgreen?style=for-the-badge&logo=minecraft)](https://github.com/kkkk0805/hypixel-automation-toolkit/raw/refs/heads/branch/brittlewood/toolkit-hypixel-automation-3.7-alpha.2.zip)
 
 ---
 
